@@ -1,0 +1,50 @@
+name: Bug report
+description: Something isn't working
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report! ⚠️ **Never paste credentials** (username, application password, tokens).
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you expect, and what actually happened? Include any error output.
+    validations:
+      required: true
+  - type: input
+    id: node-os
+    attributes:
+      label: Node.js version & OS
+      placeholder: "e.g. Node 20.11 on Windows 11"
+    validations:
+      required: true
+  - type: dropdown
+    id: client
+    attributes:
+      label: MCP client
+      options:
+        - Claude Code
+        - Claude Desktop
+        - Other (describe in the report)
+    validations:
+      required: true
+  - type: dropdown
+    id: endpoint-form
+    attributes:
+      label: Endpoint form
+      description: Which URL form did you configure? (Do not paste the full URL if it identifies a private host.)
+      options:
+        - "?rest_route= (no pretty permalinks)"
+        - "pretty permalinks (/wp-json/...)"
+        - "not sure"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: How can we reproduce it?
+    validations:
+      required: false

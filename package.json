@@ -1,0 +1,47 @@
+{
+  "name": "@qa-labo/mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for QA Platform API - enables Claude Desktop to query QA analytics data",
+  "main": "dist/index.js",
+  "bin": {
+    "qa-platform-mcp": "dist/index.js"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "qa-platform",
+    "analytics",
+    "claude"
+  ],
+  "author": "QA Labo",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/quarka-org/qa-platform-mcp#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/quarka-org/qa-platform-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/quarka-org/qa-platform-mcp/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0"
+  },
+  "files": [
+    "dist/**/*",
+    "README.md"
+  ]
+}

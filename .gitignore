@@ -1,0 +1,6 @@
+node_modules/
+# dist/ is intentionally committed (T104): clone-and-run for demo/local use.
+# Rebuild with `npm run build` and commit the updated dist alongside src.
+*.log
+.DS_Store
+*.tsbuildinfo
